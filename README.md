@@ -2,7 +2,7 @@
 
 照会された日本国の法令について、いま有効な版の条文を、法令ごとに一つの JSON で置きます。
 
-これは [jp-law-mcp](https://github.com/hirokawaguchi/jp-law-mcp) のソースとは別の公開データです。e-Gov 法令 API v2 の XML を、固定した J-LEGAL-OKF の変換手順で項・号に分けた結果です。
+これは、e-Gov 法令 API v2 の XML を、固定した J-LEGAL-OKF の変換手順で項・号に分けた結果です。
 
 ## 読み方
 
