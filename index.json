@@ -1,0 +1,9 @@
+{
+  "profile": "J-LEGAL-OKF/0.3.0-draft",
+  "converter": {
+    "name": "JORI Engine",
+    "version": "0.2.0-draft",
+    "profile": "J-LEGAL-OKF/0.3.0-draft"
+  },
+  "laws": []
+}
