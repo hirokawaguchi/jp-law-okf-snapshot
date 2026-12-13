@@ -1,0 +1,226 @@
+{
+  "law_id": "322AC0000000125",
+  "law_num": "昭和二十二年法律第百二十五号",
+  "law_title": "国家賠償法",
+  "law_revision_id": "322AC0000000125_19471027_000000000000000",
+  "as_of": "2026-12-14",
+  "source_sha256": "c8de2545ef7cbdefbfa99b21a68f11a05f1a53f86a78f976eef4cc7b7de17054",
+  "conversion_refused": false,
+  "provisions": [
+    {
+      "kind": "article",
+      "locator": "/law/root/main_provision/u-193b76a67d162091-lawbody-1-mainprovision-1/article/article-4",
+      "ordinal": 4,
+      "branch": [],
+      "parent": "node_e0fbc733-2462-535c-bcd3-fa72d1e682a8",
+      "node_id": "node_034e302c-07bb-5576-bedb-864783ff7578",
+      "heading": "第四条",
+      "text": "第四条国又は公共団体の損害賠償の責任については、前三条の規定によるの外、民法の規定による。",
+      "version_id": "ver_cba11fc6-4df8-528b-b332-073f22afce96"
+    },
+    {
+      "kind": "article",
+      "locator": "/law/root/main_provision/u-193b76a67d162091-lawbody-1-mainprovision-1/article/article-5",
+      "ordinal": 5,
+      "branch": [],
+      "parent": "node_e0fbc733-2462-535c-bcd3-fa72d1e682a8",
+      "node_id": "node_0c0fed50-0337-5147-a555-e0a7a273d74d",
+      "heading": "第五条",
+      "text": "第五条国又は公共団体の損害賠償の責任について民法以外の他の法律に別段の定があるときは、その定めるところによる。",
+      "version_id": "ver_91d872e0-377e-5770-9be6-7495724ca103"
+    },
+    {
+      "kind": "paragraph",
+      "locator": "/law/root/main_provision/u-193b76a67d162091-lawbody-1-mainprovision-1/article/article-1/paragraph/paragraph-2",
+      "ordinal": 2,
+      "branch": [],
+      "parent": "node_8f3a3928-d297-57f6-a1be-8c5685da42cd",
+      "node_id": "node_1d537c70-ff0f-58ba-a40d-3da70a9991b2",
+      "heading": null,
+      "text": "前項の場合において、公務員に故意又は重大な過失があつたときは、国又は公共団体は、その公務員に対して求償権を有する。",
+      "version_id": "ver_fafcce19-e04d-5301-a8a7-1e899140bbe4"
+    },
+    {
+      "kind": "paragraph",
+      "locator": "/law/root/main_provision/u-193b76a67d162091-lawbody-1-mainprovision-1/article/article-2/paragraph/paragraph-2",
+      "ordinal": 2,
+      "branch": [],
+      "parent": "node_58d46f3e-cbee-5050-a520-bf523ec3c604",
+      "node_id": "node_2603e23c-28ba-5373-b904-0a7c309fb9c0",
+      "heading": null,
+      "text": "前項の場合において、他に損害の原因について責に任ずべき者があるときは、国又は公共団体は、これに対して求償権を有する。",
+      "version_id": "ver_8f2637e7-61f4-59a7-8435-875cc3110258"
+    },
+    {
+      "kind": "paragraph",
+      "locator": "/law/root/main_provision/u-193b76a67d162091-lawbody-1-mainprovision-1/article/article-4/paragraph/paragraph-1",
+      "ordinal": 1,
+      "branch": [],
+      "parent": "node_034e302c-07bb-5576-bedb-864783ff7578",
+      "node_id": "node_320903b1-045d-53b2-95d3-f702e468912b",
+      "heading": null,
+      "text": "国又は公共団体の損害賠償の責任については、前三条の規定によるの外、民法の規定による。",
+      "version_id": "ver_38e99102-ae51-5238-b7b1-dd1105cb6b6e"
+    },
+    {
+      "kind": "article",
+      "locator": "/law/root/main_provision/u-193b76a67d162091-lawbody-1-mainprovision-1/article/article-2",
+      "ordinal": 2,
+      "branch": [],
+      "parent": "node_e0fbc733-2462-535c-bcd3-fa72d1e682a8",
+      "node_id": "node_58d46f3e-cbee-5050-a520-bf523ec3c604",
+      "heading": "第二条",
+      "text": "第二条道路、河川その他の公の営造物の設置又は管理に瑕疵があつたために他人に損害を生じたときは、国又は公共団体は、これを賠償する責に任ずる。前項の場合において、他に損害の原因について責に任ずべき者があるときは、国又は公共団体は、これに対して求償権を有する。",
+      "version_id": "ver_2e0136d9-670f-58da-aecf-79ea99318a9e"
+    },
+    {
+      "kind": "paragraph",
+      "locator": "/law/root/main_provision/u-193b76a67d162091-lawbody-1-mainprovision-1/article/article-1/paragraph/paragraph-1",
+      "ordinal": 1,
+      "branch": [],
+      "parent": "node_8f3a3928-d297-57f6-a1be-8c5685da42cd",
+      "node_id": "node_59b117e4-df6d-56ae-8fb0-3e9610c55594",
+      "heading": null,
+      "text": "国又は公共団体の公権力の行使に当る公務員が、その職務を行うについて、故意又は過失によつて違法に他人に損害を加えたときは、国又は公共団体が、これを賠償する責に任ずる。",
+      "version_id": "ver_011d11b8-37a7-55a8-b241-5f57952d2f96"
+    },
+    {
+      "kind": "law",
+      "locator": "/law/root",
+      "ordinal": null,
+      "branch": [],
+      "parent": null,
+      "node_id": "node_7331860b-c9e3-5bdd-b80c-d31cb3de1246",
+      "heading": "国家賠償法",
+      "text": "",
+      "version_id": "ver_479e3f46-8d75-523a-80ae-2dac3b71623b"
+    },
+    {
+      "kind": "paragraph",
+      "locator": "/law/root/main_provision/u-193b76a67d162091-lawbody-1-mainprovision-1/article/article-6/paragraph/paragraph-1",
+      "ordinal": 1,
+      "branch": [],
+      "parent": "node_fdbcb498-8fcc-5d80-9571-dee3116f675c",
+      "node_id": "node_82d08354-ccba-56db-8511-2ff514458f1b",
+      "heading": null,
+      "text": "この法律は、外国人が被害者である場合には、相互の保証があるときに限り、これを適用する。",
+      "version_id": "ver_66054ba5-4913-535c-bcfd-ec65ff96932b"
+    },
+    {
+      "kind": "article",
+      "locator": "/law/root/main_provision/u-193b76a67d162091-lawbody-1-mainprovision-1/article/article-1",
+      "ordinal": 1,
+      "branch": [],
+      "parent": "node_e0fbc733-2462-535c-bcd3-fa72d1e682a8",
+      "node_id": "node_8f3a3928-d297-57f6-a1be-8c5685da42cd",
+      "heading": "第一条",
+      "text": "第一条国又は公共団体の公権力の行使に当る公務員が、その職務を行うについて、故意又は過失によつて違法に他人に損害を加えたときは、国又は公共団体が、これを賠償する責に任ずる。前項の場合において、公務員に故意又は重大な過失があつたときは、国又は公共団体は、その公務員に対して求償権を有する。",
+      "version_id": "ver_00fee493-8ebd-582c-95db-fc9cb44b42db"
+    },
+    {
+      "kind": "paragraph",
+      "locator": "/law/root/supplementary_provision/u-4bc3d4a6dc115a23-lawbody-1-supplprovision-1/paragraph/paragraph-1",
+      "ordinal": 1,
+      "branch": [],
+      "parent": "node_d245d3e6-df19-507b-be8d-0e69d036315d",
+      "node_id": "node_9190a2db-f673-5dc5-8dc4-8b58ab640e8c",
+      "heading": null,
+      "text": "この法律は、公布の日から、これを施行する。",
+      "version_id": "ver_5aa1bf33-0604-5608-88fc-3c10ef942688"
+    },
+    {
+      "kind": "paragraph",
+      "locator": "/law/root/main_provision/u-193b76a67d162091-lawbody-1-mainprovision-1/article/article-2/paragraph/paragraph-1",
+      "ordinal": 1,
+      "branch": [],
+      "parent": "node_58d46f3e-cbee-5050-a520-bf523ec3c604",
+      "node_id": "node_9ca2152c-c615-542c-99d3-3e8da6a3806c",
+      "heading": null,
+      "text": "道路、河川その他の公の営造物の設置又は管理に瑕疵があつたために他人に損害を生じたときは、国又は公共団体は、これを賠償する責に任ずる。",
+      "version_id": "ver_8c56d2af-10fb-584e-8bf2-81eea0545bef"
+    },
+    {
+      "kind": "article",
+      "locator": "/law/root/main_provision/u-193b76a67d162091-lawbody-1-mainprovision-1/article/article-3",
+      "ordinal": 3,
+      "branch": [],
+      "parent": "node_e0fbc733-2462-535c-bcd3-fa72d1e682a8",
+      "node_id": "node_c09db962-9867-5011-8958-8f0403703755",
+      "heading": "第三条",
+      "text": "第三条前二条の規定によつて国又は公共団体が損害を賠償する責に任ずる場合において、公務員の選任若しくは監督又は公の営造物の設置若しくは管理に当る者と公務員の俸給、給与その他の費用又は公の営造物の設置若しくは管理の費用を負担する者とが異なるときは、費用を負担する者もまた、その損害を賠償する責に任ずる。前項の場合において、損害を賠償した者は、内部関係でその損害を賠償する責任ある者に対して求償権を有する。",
+      "version_id": "ver_e209edc6-8875-5570-8a13-72bbb4873f1e"
+    },
+    {
+      "kind": "supplementary_provision",
+      "locator": "/law/root/supplementary_provision/u-4bc3d4a6dc115a23-lawbody-1-supplprovision-1",
+      "ordinal": null,
+      "branch": [],
+      "parent": "node_7331860b-c9e3-5bdd-b80c-d31cb3de1246",
+      "node_id": "node_d245d3e6-df19-507b-be8d-0e69d036315d",
+      "heading": "附　則",
+      "text": "",
+      "version_id": "ver_9b433ab9-6e41-5295-97d6-c8280f6a0f6a"
+    },
+    {
+      "kind": "main_provision",
+      "locator": "/law/root/main_provision/u-193b76a67d162091-lawbody-1-mainprovision-1",
+      "ordinal": null,
+      "branch": [],
+      "parent": "node_7331860b-c9e3-5bdd-b80c-d31cb3de1246",
+      "node_id": "node_e0fbc733-2462-535c-bcd3-fa72d1e682a8",
+      "heading": null,
+      "text": "",
+      "version_id": "ver_cc4e399f-16dd-52b1-95de-af3800531e4b"
+    },
+    {
+      "kind": "paragraph",
+      "locator": "/law/root/main_provision/u-193b76a67d162091-lawbody-1-mainprovision-1/article/article-3/paragraph/paragraph-1",
+      "ordinal": 1,
+      "branch": [],
+      "parent": "node_c09db962-9867-5011-8958-8f0403703755",
+      "node_id": "node_ebebaeea-8b34-5816-b8a9-b00b97edc31f",
+      "heading": null,
+      "text": "前二条の規定によつて国又は公共団体が損害を賠償する責に任ずる場合において、公務員の選任若しくは監督又は公の営造物の設置若しくは管理に当る者と公務員の俸給、給与その他の費用又は公の営造物の設置若しくは管理の費用を負担する者とが異なるときは、費用を負担する者もまた、その損害を賠償する責に任ずる。",
+      "version_id": "ver_4e453167-dd8a-5d24-aad5-0c1b8366e8b5"
+    },
+    {
+      "kind": "paragraph",
+      "locator": "/law/root/main_provision/u-193b76a67d162091-lawbody-1-mainprovision-1/article/article-3/paragraph/paragraph-2",
+      "ordinal": 2,
+      "branch": [],
+      "parent": "node_c09db962-9867-5011-8958-8f0403703755",
+      "node_id": "node_ed9f8f93-45d7-5d43-ba09-d21329f770f2",
+      "heading": null,
+      "text": "前項の場合において、損害を賠償した者は、内部関係でその損害を賠償する責任ある者に対して求償権を有する。",
+      "version_id": "ver_91ba43ee-3ce5-5fe6-b4a2-f1fc96034ac5"
+    },
+    {
+      "kind": "paragraph",
+      "locator": "/law/root/main_provision/u-193b76a67d162091-lawbody-1-mainprovision-1/article/article-5/paragraph/paragraph-1",
+      "ordinal": 1,
+      "branch": [],
+      "parent": "node_0c0fed50-0337-5147-a555-e0a7a273d74d",
+      "node_id": "node_f5535eb5-bfce-53bb-9ea8-c695d6cdb29c",
+      "heading": null,
+      "text": "国又は公共団体の損害賠償の責任について民法以外の他の法律に別段の定があるときは、その定めるところによる。",
+      "version_id": "ver_92e0af02-f6bc-5e94-9bff-683d78265335"
+    },
+    {
+      "kind": "article",
+      "locator": "/law/root/main_provision/u-193b76a67d162091-lawbody-1-mainprovision-1/article/article-6",
+      "ordinal": 6,
+      "branch": [],
+      "parent": "node_e0fbc733-2462-535c-bcd3-fa72d1e682a8",
+      "node_id": "node_fdbcb498-8fcc-5d80-9571-dee3116f675c",
+      "heading": "第六条",
+      "text": "第六条この法律は、外国人が被害者である場合には、相互の保証があるときに限り、これを適用する。",
+      "version_id": "ver_1acc4887-303c-563b-acf0-b1765bc77ca1"
+    }
+  ],
+  "profile": "J-LEGAL-OKF/0.3.0-draft",
+  "converter": {
+    "name": "JORI Engine",
+    "version": "0.2.0-draft",
+    "profile": "J-LEGAL-OKF/0.3.0-draft"
+  }
+}
